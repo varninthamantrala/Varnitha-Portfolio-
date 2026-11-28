@@ -10,6 +10,7 @@ export const profile = {
   resume: './Varnitha_Mantrala_Resume_v2.docx', // e.g. ./path/to/resume- make it pdf later
   about:
     'Analyst at HCLTech and I build full-stack and simulation software for finance: a real-time trading platform, a credit-risk game, and a monetary-policy engine whose scores are verified by replaying every decision on the server.',
+  tagline: "Building financial systems, simulations, and data-driven products.",
 };
 
 export interface Project {
